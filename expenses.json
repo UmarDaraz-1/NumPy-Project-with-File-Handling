@@ -1,0 +1,20 @@
+[
+    {
+        "amount": 1000.0,
+        "category": "Cafe",
+        "date": "2025-08-22",
+        "note": "expense at canteen for night coffe"
+    },
+    {
+        "amount": 200.0,
+        "category": "petrol",
+        "date": "2025-08-21",
+        "note": "travel expense"
+    },
+    {
+        "amount": 5000.0,
+        "category": "Car",
+        "date": "2025-09-22",
+        "note": "Car Engine Expences"
+    }
+]
